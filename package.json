@@ -1,0 +1,53 @@
+{
+  "name": "merino-light",
+  "displayName": "Merino Light",
+  "description": "A crisp cool-neutral light theme for VS Code with layered slate UI surfaces, semantic syntax highlighting, and a calibrated 16-color terminal palette.",
+  "version": "1.0.0",
+  "publisher": "HUAYANGTIAN",
+  "author": "HUAYANGTIAN",
+  "license": "MIT",
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#f6f7f9",
+    "theme": "light"
+  },
+  "keywords": [
+    "light",
+    "theme",
+    "color-theme",
+    "merino",
+    "slate",
+    "minimal",
+    "terminal",
+    "blue"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/amm10090/merino-light-vscode"
+  },
+  "homepage": "https://github.com/amm10090/merino-light-vscode",
+  "bugs": {
+    "url": "https://github.com/amm10090/merino-light-vscode/issues"
+  },
+  "scripts": {
+    "package": "vsce package --no-dependencies"
+  },
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Merino Light",
+        "uiTheme": "vs",
+        "path": "./themes/merino-light-color-theme.json"
+      }
+    ]
+  },
+  "devDependencies": {
+    "@vscode/vsce": "4.1.0"
+  }
+}
